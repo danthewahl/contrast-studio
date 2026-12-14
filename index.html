@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Check WCAG text contrast for two opaque sRGB colors."><title>Contrast Studio | Text contrast checker</title><link rel="stylesheet" href="./styles.css"></head>
+<body><main class="shell">
+<header><p class="kicker">COLOR UTILITIES &nbsp; / &nbsp; 01</p><h1>Contrast <em>Studio</em></h1><p class="intro">Test two colors before they go into your design. Everything stays in your browser.</p></header>
+<div class="workbench">
+<section class="panel tools" aria-labelledby="controls"><h2 id="controls">Color pair</h2><p class="help" id="format">Enter a hex color, for example #172033 or #fff.</p>
+<div class="colors">
+<div class="color"><label for="fg">Text color</label><div class="pair"><input id="fg" aria-describedby="format fg-error" maxlength="8" spellcheck="false" autocomplete="off" value="#172033"><input type="color" id="fg-picker" aria-label="Pick text color" value="#172033"></div><p class="error" id="fg-error"></p></div>
+<div class="color"><label for="bg">Background color</label><div class="pair"><input id="bg" aria-describedby="format bg-error" maxlength="8" spellcheck="false" autocomplete="off" value="#F5E9CB"><input type="color" id="bg-picker" aria-label="Pick background color" value="#f5e9cb"></div><p class="error" id="bg-error"></p></div>
+</div>
+<button type="button" id="swap">Swap colors</button>
+<div class="results" aria-live="polite" aria-atomic="true">
+<p class="kicker">CONTRAST RATIO</p><p class="ratio" id="ratio">—</p><p class="help" id="summary">Choose two valid colors to compare.</p>
+<ul class="scores" id="scores" hidden>
+<li><span>AA · Normal <small>4.5:1</small></span><strong id="aaNormal"></strong></li>
+<li><span>AA · Large <small>3:1</small></span><strong id="aaLarge"></strong></li>
+<li><span>AAA · Normal <small>7:1</small></span><strong id="aaaNormal"></strong></li>
+<li><span>AAA · Large <small>4.5:1</small></span><strong id="aaaLarge"></strong></li>
+</ul></div></section>
+<section class="panel sample" aria-labelledby="preview-title"><h2 id="preview-title">Live preview</h2><div id="preview"><p class="sample-tag">A SAMPLE IN TYPE</p><p class="sample-large">Good things<br>take time.</p><p class="sample-small">Consistent contrast makes text easier to read in more conditions. Try a pair you use often.</p></div>
+<p class="help">Large text: at least 24 CSS px regular or about 18.67 CSS px bold.</p><div id="export"><label for="css">CSS variables</label><textarea id="css" readonly rows="4" spellcheck="false"></textarea><button type="button" id="copy">Copy CSS</button></div><p class="help" id="copy-status" role="status"></p></section></div>
+<footer>Checks only opaque sRGB text/background pairs. A passing ratio does not establish WCAG conformance. <a href="https://www.w3.org/TR/WCAG22/#contrast-minimum">WCAG 2.2 guidance</a></footer></main>
+<script type="module" src="./studio.mjs"></script></body></html>
